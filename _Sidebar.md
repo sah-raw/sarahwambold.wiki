@@ -1,0 +1,1 @@
+![Stargazers](images/logo_stargazers_bug.svg)
